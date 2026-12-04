@@ -22,10 +22,8 @@ cask "markmer" do
   ]
 
   caveats <<~EOS
-    Markmer is open source but not notarized. On first launch macOS will
-    refuse to open it. Either click "Open Anyway" in System Settings >
-    Privacy & Security, or install with the quarantine flag disabled:
-
-      brew install --no-quarantine dhanajitkapali/tap/markmer
+    Markmer is open source but not notarized, so macOS blocks its first
+    launch. Open Markmer once, then go to System Settings > Privacy & Security
+    and click "Open Anyway".
   EOS
 end
